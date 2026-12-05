@@ -5,9 +5,9 @@ scan the sites you find across a 4400 × 3000 sector, log what they hold, and br
 before the tank runs dry. Ice moons, rock fields, relic rings, derelicts and old beacons each answer
 a scan differently and each pays into a different column of the manifest.
 
-![rank](https://make.fun/best-space-exploration-game-20261204-1200/alinsyirahainun-rgb/kestrel-drift/rank.svg)
-![reward](https://make.fun/best-space-exploration-game-20261204-1200/alinsyirahainun-rgb/kestrel-drift/reward.svg)
-![make.fun](https://make.fun/badge.svg)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/alinsyirahainun-rgb/kestrel-drift/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/alinsyirahainun-rgb/kestrel-drift/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 An entry for [make.fun](https://make.fun)'s *best space exploration game* bounty.
 
